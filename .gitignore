@@ -1,0 +1,12 @@
+build/
+captures/
+Aether.exe
+error.log
+*.aether
+.vscode/
+
+
+!assets/*.aether
+studio.glsl
+vendor/
+backups/
